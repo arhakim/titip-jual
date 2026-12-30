@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Marketplace perlengkapan olahraga preloved di Indonesia untuk jual beli langsung atau konsinyasi, dengan pencarian produk, negosiasi, pembayaran, dan pengiriman.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
