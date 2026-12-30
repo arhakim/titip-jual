@@ -1,4 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Manrope', sans-serif;
+  --color-ink: #131b28;
+  --color-muted: #536070;
+  --color-line: #e3e7e9;
+  --color-lime: #dcf95d;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  button:not(:disabled) { cursor: pointer; }
+  :where(a, button, input, select, textarea):focus-visible { outline: 2px solid #547300; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+  }
+}
 
 .figma-custom-code-fragment {
   display: contents;
